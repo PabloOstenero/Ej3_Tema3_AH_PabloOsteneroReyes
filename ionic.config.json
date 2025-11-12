@@ -1,0 +1,7 @@
+{
+  "name": "Ej3_Tema3_PabloOsteneroReyes",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
